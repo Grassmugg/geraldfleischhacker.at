@@ -41,6 +41,16 @@
       "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
     },
     {
+      "datum": "2027-01-20",
+      "uhrzeit": "20:00",
+      "ort": "Mödling",
+      "spielstaette": "Stadtgalerie Mödling",
+      "ticket_url": "https://www.oeticket.com/noapp/event/gerald-fleischhacker-alter-nicer-mann-die-stadtgalerie-moedling-22407116/?affiliate=G44&utm_campaign=webattack&utm_source=G44&utm_medium=dp",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Ticketlink aus dem Programmkalender; Buchbarkeit nicht garantiert"
+    },
+    {
       "datum": "2027-01-23",
       "uhrzeit": "19:45",
       "ort": "Wien",
@@ -69,6 +79,16 @@
       "status": "",
       "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
       "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-02-26",
+      "uhrzeit": "19:30",
+      "ort": "Bad Tatzmannsdorf",
+      "spielstaette": "Kultursaal Bad Tatzmannsdorf",
+      "ticket_url": "https://shop.tatzmannsdorf.at/event/detail/buchen/kabarett-mit-gerald-fleischhacker",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Ticketlink aus dem Programmkalender; Buchbarkeit nicht garantiert"
     },
     {
       "datum": "2027-03-09",
@@ -119,6 +139,16 @@
       "status": "",
       "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
       "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-04-28",
+      "uhrzeit": "20:00",
+      "ort": "Wien",
+      "spielstaette": "Kulisse",
+      "ticket_url": "https://www.oeticket.com/noapp/event/gerald-fleischhacker-alter-nicer-mann-kulisse-22427895/?affiliate=G44&utm_campaign=webattack&utm_source=G44&utm_medium=dp",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Ticketlink aus dem Programmkalender; Buchbarkeit nicht garantiert"
     },
     {
       "datum": "2027-05-19",
