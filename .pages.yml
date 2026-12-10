@@ -1,0 +1,149 @@
+# Konfiguration für Pages CMS (pagescms.org)
+media:
+  input: assets
+  output: /assets
+content:
+  - name: inhalt
+    label: Website-Texte
+    type: file
+    path: inhalt.json
+    format: json
+    fields:
+      - name: claim
+        label: "Claim"
+        type: string
+      - name: bio_1
+        label: "Bio Absatz 1"
+        type: text
+      - name: bio_2
+        label: "Bio Absatz 2"
+        type: text
+      - name: programm_1
+        label: "Programm Absatz 1"
+        type: text
+      - name: programm_2
+        label: "Programm Absatz 2"
+        type: text
+      - name: zitat_1
+        label: "Publikumsreaktion 1"
+        type: string
+      - name: zitat_2
+        label: "Publikumsreaktion 2"
+        type: string
+      - name: zitat_3
+        label: "Publikumsreaktion 3"
+        type: string
+      - name: presse_zitat
+        label: "Pressezitat"
+        type: string
+      - name: presse_quelle
+        label: "Quelle"
+        type: string
+      - name: kontakt_name
+        label: "Booking Firma"
+        type: string
+      - name: kontakt_person
+        label: "Booking Person"
+        type: string
+      - name: kontakt_email
+        label: "Booking E-Mail"
+        type: string
+      - name: kontakt_telefon
+        label: "Booking Telefon"
+        type: string
+      - name: kontakt_url
+        label: "Booking URL"
+        type: string
+      - name: betreiber
+        label: "Websitebetreiber"
+        type: string
+      - name: anschrift
+        label: "Anschrift"
+        type: string
+      - name: bild_1
+        label: Website-Foto 1
+        type: image
+      - name: bild_2
+        label: Website-Foto 2
+        type: image
+      - name: bild_3
+        label: Website-Foto 3
+        type: image
+  - name: termine
+    label: Tourtermine
+    type: file
+    path: termine.json
+    format: json
+    fields:
+      - name: termine
+        label: Termine
+        type: object
+        list: true
+        fields:
+          - name: datum
+            label: "Datum YYYY-MM-DD"
+            type: string
+          - name: uhrzeit
+            label: "Uhrzeit"
+            type: string
+          - name: ort
+            label: "Ort"
+            type: string
+          - name: spielstaette
+            label: "Spielstätte"
+            type: string
+          - name: ticket_url
+            label: "Ticket URL"
+            type: string
+          - name: status
+            label: "Status (ausverkauft / anbieter_uebersicht / leer)"
+            type: string
+
+          - name: quelle
+            label: Recherchequelle
+            type: string
+          - name: link_geprueft
+            label: Prüfvermerk
+            type: string
+
+  - name: shop
+    label: Nice Dinge / Merch
+    type: file
+    path: shop.json
+    format: json
+    fields:
+      - name: sichtbar
+        label: Merch-Link in der Hauptnavigation anzeigen
+        type: boolean
+      - name: titel
+        label: Überschrift
+        type: string
+      - name: einleitung
+        label: Einleitung
+        type: text
+      - name: produkte
+        label: Produkte
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Produktname
+            type: string
+          - name: beschreibung
+            label: Beschreibung
+            type: text
+          - name: preis
+            label: Preistext (optional)
+            type: string
+          - name: bild
+            label: Produktfoto
+            type: image
+          - name: url
+            label: Externer Shoplink
+            type: string
+          - name: aktiv
+            label: Kaufen-Link aktiv
+            type: boolean
+          - name: hinweis
+            label: Buttontext / Status
+            type: string

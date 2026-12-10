@@ -1,0 +1,164 @@
+{
+  "termine": [
+    {
+      "datum": "2026-12-03",
+      "uhrzeit": "19:00",
+      "ort": "Obertauern",
+      "spielstaette": "Obertauern",
+      "ticket_url": "https://www.oeticket.com/artist/gerald-fleischhacker/",
+      "status": "anbieter_uebersicht",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2026-12-13",
+      "uhrzeit": "19:45",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://www.wien-ticket.at/de/ticket/133644/kabarett-gerald-fleischhacker-alter-nicer-mann-casanova-vienna",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-01-10",
+      "uhrzeit": "13:00",
+      "ort": "Wien",
+      "spielstaette": "Orpheum Wien",
+      "ticket_url": "https://www.oeticket.com/event/gerald-fleischhacker-alter-nicer-mann-orpheum-wien-22393641/",
+      "status": "",
+      "quelle": "https://www.oeticket.com/event/gerald-fleischhacker-alter-nicer-mann-orpheum-wien-22393641/",
+      "link_geprueft": "Direkte Veranstaltungsseite bestätigt"
+    },
+    {
+      "datum": "2027-01-12",
+      "uhrzeit": "20:00",
+      "ort": "Kleinneusiedl",
+      "spielstaette": "Papierfabrik Varieté",
+      "ticket_url": "https://shop.papierfabrik-variete.tixu.io/tickets/1/284",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-01-23",
+      "uhrzeit": "19:45",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/gerald-fleischhacker-alter-nicer-mann-9/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-02-12",
+      "uhrzeit": "19:30",
+      "ort": "Tulln",
+      "spielstaette": "Danubium",
+      "ticket_url": "https://www.oeticket.com/event/gerald-fleischhacker-alter-nicer-mann-danubium-tulln-21553247/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-02-18",
+      "uhrzeit": "19:30",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/gerald-fleischhacker-alter-nicer-mann-10/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-03-09",
+      "uhrzeit": "19:30",
+      "ort": "Linz",
+      "spielstaette": "Posthof",
+      "ticket_url": "https://www.oeticket.com/noapp/event/gerald-fleischhacker-alter-nicer-mann-posthof-21733983/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-03-18",
+      "uhrzeit": "19:30",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/gerald-fleischhacker-alter-nicer-mann-11/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-04-07",
+      "uhrzeit": "19:30",
+      "ort": "Graz",
+      "spielstaette": "Theater der Komödie",
+      "ticket_url": "https://ticketzentrum.buehnen-graz.com/vorstellung/2027-04-07-193000/?lang=de",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-04-18",
+      "uhrzeit": "11:00",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/matinee-gerald-fleischhacker-alter-nicer-mann-3/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-04-22",
+      "uhrzeit": "19:30",
+      "ort": "Pregarten",
+      "spielstaette": "Bruckmühle",
+      "ticket_url": "https://www.oeticket.com/noapp/event/gerald-fleischhacker-alter-nicer-mann-bruckmuehle-pregarten-21623204/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-05-19",
+      "uhrzeit": "20:00",
+      "ort": "Schlüßlberg",
+      "spielstaette": "Hofbühne Tegernbach",
+      "ticket_url": "https://www.hofbuehne.at/aktuell.htm",
+      "status": "anbieter_uebersicht",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-05-24",
+      "uhrzeit": "19:30",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/gerald-fleischhacker-alter-nicer-mann-7/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-06-12",
+      "uhrzeit": "19:45",
+      "ort": "Wien",
+      "spielstaette": "Casanova Vienna",
+      "ticket_url": "https://casanova-vienna.at/events/gerald-fleischhacker-alter-nicer-mann-8/",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    },
+    {
+      "datum": "2027-11-25",
+      "uhrzeit": "19:30",
+      "ort": "Graz",
+      "spielstaette": "Theater der Komödie",
+      "ticket_url": "https://tickets.buehnen-graz.com/selection/event/seat?perfId=10229812996779",
+      "status": "",
+      "quelle": "https://www.kabarett.at/programme/2331/gerald_fleischhacker-alter_nicer_mann/termine.html",
+      "link_geprueft": "Zielseite gefunden, Buchbarkeit nicht garantiert"
+    }
+  ]
+}

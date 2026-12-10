@@ -1,0 +1,25 @@
+{
+  "sichtbar": false,
+  "titel": "Dinge, die ein alter nicer Mann braucht.",
+  "einleitung": "Nice Dinge für abseits der Bühne.",
+  "produkte": [
+    {
+      "name": "Wermut gegen Schwermut",
+      "beschreibung": "Ausgesucht von Gerald Fleischhacker · Weingut Steininger",
+      "preis": "17 € laut Anbieter (Stand November 2026)",
+      "bild": "",
+      "url": "https://www.weingut-steininger.at/produkt-kategorie/specials/",
+      "aktiv": true,
+      "hinweis": "Zum Steininger-Shop (Produktkategorie)"
+    },
+    {
+      "name": "Nice Leiberl",
+      "beschreibung": "T-Shirts und andere nice Sachen – bald bei Spreadshirt.",
+      "preis": "",
+      "bild": "",
+      "url": "",
+      "aktiv": false,
+      "hinweis": "Demnächst"
+    }
+  ]
+}

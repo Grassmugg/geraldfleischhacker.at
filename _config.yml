@@ -1,0 +1,6 @@
+# GitHub Pages (Jekyll) settings: the site is plain static HTML.
+# Keep internal documentation and maintenance scripts off the public site.
+exclude:
+  - docs
+  - scripts
+  - README.md
