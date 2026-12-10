@@ -77,10 +77,13 @@ python3 scripts/test_sync.py
 
 ## Hosting
 
-GitHub Pages, *Deploy from a branch*, `main` / root. DNS for `geraldfleischhacker.at`:
+GitHub Pages, *Deploy from a branch*, `main` / root. The canonical address is
+`www.geraldfleischhacker.at` (see `CNAME`); GitHub redirects the bare domain to it automatically.
 
-- `A`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+DNS:
+
 - `CNAME` `www`: `grassmugg.github.io`
+- `A` `geraldfleischhacker.at` (for the redirect): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
 
 Enable *Enforce HTTPS* in *Settings → Pages* once DNS has propagated.
 
